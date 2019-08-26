@@ -1,7 +1,8 @@
-Welcome to the webicp wiki!
-### NAME : NAGABINDU MADAMANCHI
-### Student ID : 21
-### ICP1
+### WEB PROGRAMMING ICP-1
+### NAME : NAGA BINDU MADAMANCHI
+### STUDENT ID : 21
+### INSTRUCTOR : VIJAYAKUMARI YERUVA
+
 ### Task1
 ### WEB STORM INSTALLING
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP%201/DOCUMENTATION/Screenshot%20(79).png?raw=true)

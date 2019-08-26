@@ -24,7 +24,7 @@ Welcome to the webicp wiki!
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP%201/DOCUMENTATION/Screenshot%20(80).png?raw=true)
 
 ### TASK 4
-### WRITE DESCRIPTION OF YOUR REPOSITORY
+### WRITE DESCRIPTION OF YOUR REPOSITORY IN README
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP%201/DOCUMENTATION/Screenshot%20(81).png?raw=true)
 
 ### TASK 5

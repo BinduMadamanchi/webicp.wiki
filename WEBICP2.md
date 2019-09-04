@@ -28,18 +28,21 @@ We can see from the below screenshot that i have used all the Paragraph tags, or
 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP2/Documentation/Task1/img4.JPG?raw=true)
 
+Here are some of the hyper links created:
+
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP2/Documentation/Task1/img5.JPG?raw=true)
 
 ### Task-2 : To Download the given source code and then run the starter code given in the'Inclass'folder with WebStorm.
 Also to add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google as shown in the Image.
 
-For this, i have to some sample google opening page. Based on that i have created all the navigation bars,search button, speech recognition ability,all the recent applications browsed in that search engine and then the bottom navigation bar.
+* For this, i have to some sample google opening page. Based on that i have created all the navigation bars,search button, speech recognition ability,all the recent applications browsed in that search engine and then the bottom navigation bar.
 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP2/Documentation/Task2/image.JPG?raw=true)
 
 ### Task-3: To create a 'cube shaped color grid' using HTML <div>, <span> elements and CSSelements with the given specifications.
 
-For doing this task, i have considered three classes in stylesheet,where i have defined all the features of the grid and then i have used those in html file for constructing the grid.
+
+* For doing this task, i have considered three classes in stylesheet,where i have defined all the features of the grid and then i have used those in html file for constructing the grid.
 
 Here is the grid that i have created as follows:
 

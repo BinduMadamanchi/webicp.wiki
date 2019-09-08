@@ -5,7 +5,7 @@
 
 ### Task-1 :To build the game of rock paper scissors using JavaScript.
 
-###Approach Followed:
+### Approach Followed:
 
 Rock Paper Scissors is a zero sum game that is usually played by two people using their hands and no tools. The idea is to make shapes with an outstretched hand where each shape will have a certain degree of power and will lead to an outcome.
 The rules require that competing players use one hand to form one of three shapes at an agreed-upon time. The person that plays the strongest “object” is the winner of the game. It's that easy.

@@ -3,9 +3,11 @@
 ### STUDENT ID : 21
 ### INSTRUCTOR : VIJAYAKUMARI YERUVA
 
-### Task-1 :To create a application where, when user mouse hovers on the image, it should change the background of the empty frame with relevant image and text. 
+### Task-1 :
+To create a application where, when user mouse hovers on the image, it should change the background of the empty frame with relevant image and text. 
 
-### Approach Followed: For this, firstly i have downloaded the given source code from the link and then modified it as per the output specified in the lesson plan.
+### Approach Followed:
+For this, firstly i have downloaded the given source code from the link and then modified it as per the output specified in the lesson plan.
 
 ### Code Snippets:
 
@@ -26,8 +28,10 @@ We can see the text and the background image on the top have been changing when 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP4/Documents/1-3.JPG?raw=true)
 
 
-### Task-2 :To create an app which makes the call to the GitHubAPI (https://api.github.com/) and displaysthe following user's accountdetails when any user issearchedbyusername.
+### Task-2 :
+To create an app which makes the call to the GitHubAPI (https://api.github.com/) and displaysthe following user's accountdetails when any user issearchedbyusername.
 
-### Approach Followed: For this, firstly i have downloaded the given source code from the link and then modified it as per the output specified in the lesson plan.
+### Approach Followed: 
+For this, firstly i have downloaded the given source code from the link and then modified it as per the output specified in the lesson plan.
 
 

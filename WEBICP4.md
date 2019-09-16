@@ -33,5 +33,29 @@ To create an app which makes the call to the GitHubAPI (https://api.github.com/)
 
 ### Approach Followed: 
 For this, firstly i have downloaded the given source code from the link and then modified it as per the output specified in the lesson plan.
+For this i have taken the code from PPT and then made it as a 'GET' request and then called the github API.
+And if it is the success, then called the display data function, which will display all the users data(of the username searched) like Name, Git ID, URL, Public Repositories fetched by the API.Then i have appended this to the HTML using ID element in HTML page.
+
+These are the screenshots of the code snippets(Html and js pages):
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP4/Documents/2-3.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP4/Documents/2-4.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP4/Documents/2-5.JPG?raw=true)
+
+### Input:
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP4/Documents/2-6.JPG?raw=true)
+
+### Output:
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP4/Documents/2-1.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP4/Documents/2-2.JPG?raw=true)
+
+
+
+
 
 

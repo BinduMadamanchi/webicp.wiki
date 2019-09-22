@@ -7,9 +7,10 @@
 ### Approach Followed:
 For this, firstly i have downloaded the given source code and then modified the code for both component.html and component.ts files.
 I have added the code as shown below.
-1-4
 
-1-5
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/1-4.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/1-5.JPG?raw=true)
 
 ### Output:
 
@@ -26,11 +27,11 @@ Once the code has been compiled successfully,it has given me the port to use fro
 
 Once i open this link, the output here looks like this:
 
-1-1
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/1-1.JPG?raw=true)
 
-1-2
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/1-2.JPG?raw=true)
 
-1-3
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/1-3.JPG?raw=true)
 
 ### Task-2 : To develop a basic calculator application using Angular (not AngularJS)elements which are discussed and used in Use Case.
 
@@ -39,13 +40,13 @@ Once i open this link, the output here looks like this:
 After downloading the given source code, i have modified both the component.html and component.ts files.
 I have added the code as shown below:
 
-2-3
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/2-3.JPG?raw=true)
 
-2-4
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/2-4.JPG?raw=true)
 
-2-5
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/2-5.JPG?raw=true)
 
-2-6
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/2-6.JPG?raw=true)
 
 ### Output:
 
@@ -62,9 +63,9 @@ Once the code has been compiled successfully,it has given me the port to use fro
 
 Once i open this link, the output here looks like this:
 
-2-1
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/2-1.JPG?raw=true)
 
-2-2
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP5/Documentation/2-2.JPG?raw=true)
 
 
 

@@ -15,7 +15,7 @@ I have initialized all the fields seperately and then appended all the parameter
 
 ### Output:
 
-https://github.com/BinduMadamanchi/webicp/blob/master/ICP6/Documentation/Output.JPG?raw=true
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP6/Documentation/Output.JPG?raw=true)
 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP6/Documentation/Output1.JPG?raw=true)
 
@@ -33,7 +33,7 @@ As to get the Keys for EDAMAM API,I have created the developer account from [htt
 
 ### Output:
 
-https://github.com/BinduMadamanchi/webicp/blob/master/ICP6/Documentation/Output.JPG?raw=true
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP6/Documentation/Output.JPG?raw=true)
 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP6/Documentation/Output1.JPG?raw=true)
 

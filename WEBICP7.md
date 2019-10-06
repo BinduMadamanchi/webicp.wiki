@@ -39,5 +39,9 @@ When the above record have been deleted, looks as follows:
 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP7/Documentation/output3.JPG?raw=true)
 
+Screenshot of the database after deeted the record present in mongodb:
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/ICP7/Documentation/output7.JPG?raw=true)
+
 
 

@@ -32,5 +32,7 @@ User can either selects the credit card or debit card option.
 
 Once the user selects the mail, the summary of the pizza order will be mailed to the user.
 
+![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP2/Documentation/Output6.JPG?raw=true)
+
 
 

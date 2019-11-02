@@ -5,7 +5,8 @@
 
 ### Task:
 
-* To Create a earthquake mobile application in android studio using the below requirements:
+To Create a earthquake mobile application in android studio using the below requirements:
+
  1)  The main activity should be a list of earthquakes with information
  2)  On clicking any item Earthquake, the user mustbe directed to the webpage of USGS which contains further information about the earthquake in the web browser. 
  3)  Follow all the three TODO instructions in the QueryUtils.javafile and two more TODO instructions in the EarthquakeActivity.javafile and AndroidManifest.xmlto complete the functionality
@@ -15,7 +16,7 @@
 Firstly, I have downloaded the given source code, then followed the TODO instructions given in the downloaded android studio code.
  I have changed the code in the follwing three files named "QueryUtils.javafile, EarthquakeActivity.javafile and AndroidManifest.xml. I just have added the below line for enabling the internet access in the android studio.
 
-  *  <uses-permission android:name="android.permission.INTERNET" />   
+    <uses-permission android:name="android.permission.INTERNET" />   
 
 After Building and running the eatrhquake android app from android studio, we will get the output from the emulator as follows:
 

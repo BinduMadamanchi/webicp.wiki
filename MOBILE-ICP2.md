@@ -10,7 +10,7 @@
 ### Approach Followed:
 
 For developing this in android studio, I have referenced the code given coffee ordering app. 
-Once I run the code when connected to the android mobile using USB, the apk file will be installed. Once user open the app, It prompts user for login. Once credentials are validated user will enter into the app.
+Once I run the code when connected to the android mobile using USB, the apk file will be installed. Once user runs the app, It prompts user for login. Once credentials are validated user will enter into the app.
 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP2/Documentation/Output1.JPG?raw=true)
 

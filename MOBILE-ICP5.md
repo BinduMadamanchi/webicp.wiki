@@ -12,9 +12,18 @@
 Firstly, I have downloaded the given source code, then I have added the specific code in EmployerModifyActivity class and EmployeeModifyActivity class.
 When I run the app after building it, the output looks as follows:
 
+Firstly I have created a Employer record and then used that as a employer for all the Employee records I have created.
+Then I have created two records.
+
+From below screenshots, we can see that I have deleted one user.
+
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP5/Documentation/Output1.JPG?raw=true)
 
+From below screenshots, we can see that I have deleted one user.
+
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP5/Documentation/Output2.JPG?raw=true)
+
+The record remaining after deleting a user:
 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP5/Documentation/Output3.JPG?raw=true)
 
@@ -30,9 +39,11 @@ When I run the app after building it, the output looks as follows:
 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP5/Documentation/Output4.JPG?raw=true)
 
-![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP5/Documentation/Output5.JPG?raw=true)
-
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP5/Documentation/Output6.JPG?raw=true)
+
+Forgot Password Screen:
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP5/Documentation/Output5.JPG?raw=true)
 
 ![](https://github.com/BinduMadamanchi/webicp/blob/master/Mobile%20ICP5/Documentation/Output7.JPG?raw=true)
 

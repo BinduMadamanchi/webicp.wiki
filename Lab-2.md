@@ -53,10 +53,10 @@ Sign in screen code image
 
 Sign in screen image
 
-### Chat,Call,Contact and Profile Tabs:
+### Chat,Call,Contact and Profile Tabs(Second screen):
 
 * After SignIn screen, this screen will be appeared.
-* Here we can see 4 different tabs for Chats,Calls,Contacts and Profile setting as shown below in the screenshot.
+* Here we can see 3 different tabs for Chats,Calls and Profile settings as shown below in the screenshot.
 * For displaying the tabs format, we have used the Fragments concept.
 
 Tabs screenshot code

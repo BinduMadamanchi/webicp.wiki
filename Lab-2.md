@@ -89,7 +89,11 @@ output
 
 ### Conclusion:
 
-We have developed this me
+We have developed this messaging application which allows user to chat with any of the contacts from addressbook individually or in a group.
+Only the authorized or registered users will be able to login to the application.
+User will be able to make a calls and also will be able to check the history from Calls Tab.
+User will be able to change his profile picture, full name and can save them.Will also be able to see the profile details of any of his contacts.
+Here we also have used the feature which will convert speech to text, which will help in messaging.
 
 
 ### References:(optional)

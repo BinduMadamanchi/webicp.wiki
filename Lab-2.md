@@ -26,15 +26,16 @@ Class Id : 29
 
 ### Registration Screen:
 
-This is the welcome screen and also the user authentication using Email/Phone number will be performed at this screen. Only after validating, user will be able to login to the messaging app.
-If user have been already registered then he can directly sign in to the application. Else, he need to register.
+* This is the welcome screen and also the user authentication using Email/Phone number will be performed at this screen.  
+* Only after validating, user will be able to login to the messaging app.
+* If user have been already registered then he can directly sign in to the application. Else, he need to register.
 
 welcome screen image
 
 ### Sign Up/Register:
 
-If the user is new to this application, he needs to get registered first in order to use the application. 
-Validation is done at this screen.For validation purposes, we have used the firebase.
+* If the user is new to this application, he needs to get registered first in order to use the application. 
+* Validation is done at this screen.For validation purposes, we have used the firebase.
 
 Signup Screen Code Image
 
@@ -44,8 +45,8 @@ Signup Screen Image
 
 ### Sign In:
 
-It the user have been already registered and wants to login, then he comes to this screen.
-The screen is as follows:
+* It the user have been already registered and wants to login, then he comes to this screen.
+* The screen is as follows:
 
 Sign in screen code image
 
@@ -53,9 +54,9 @@ Sign in screen image
 
 ### Chat,Call,Contact and Profile Tabs:
 
-After SignIn screen, this screen will be appeared.
-Here we can see 4 different tabs for Chats,Calls,Contacts and Profile setting as shown below in the screenshot.
-For displaying the tabs format, we have used the Fragments concept.
+* After SignIn screen, this screen will be appeared.
+* Here we can see 4 different tabs for Chats,Calls,Contacts and Profile setting as shown below in the screenshot.
+* For displaying the tabs format, we have used the Fragments concept.
 
 Tabs screenshot code
 
@@ -63,37 +64,38 @@ Tabs screenshot
 
 ### User's Profile Page:
 
-From this page, user will be able to change the name and the profile photo and then can save them.
-User will also be able to check the another's user profile like photo, name, media sent to him and favourite messages with that user.
+* From this page, user will be able to change the name and the profile photo and then can save them.
+* User will also be able to check the another's user profile like photo, name, media sent to him and favourite messages 
+  with that user.
 
 code
 image
 
 ### Contacts Tab:
 
-The contacts can be imported from addressbook.
-For this, we need to enable to the read permission in android.xml in order to do this.
-We have also used the adapter concept to display all the contacts in the listview.
+* The contacts can be imported from addressbook.
+* For this, we need to enable to the read permission in android.xml in order to do this.
+* We have also used the adapter concept to display all the contacts in the listview.
 
 code
 image
 
 ### Calls Tab:
 
-It will show the calls history of the user i.e the calls that are done from this app.
-All the calls will be displayed in the form of list view.
-In order to display the calls in the list view, we are using the adapter concept.
+* It will show the calls history of the user i.e the calls that are done from this app.
+* All the calls will be displayed in the form of list view.
+* In order to display the calls in the list view, we are using the adapter concept.
 
 code
 output
 
 ### Conclusion:
 
-We have developed this messaging application which allows user to chat with any of the contacts from addressbook individually or in a group.
-Only the authorized or registered users will be able to login to the application.
-User will be able to make a calls and also will be able to check the history from Calls Tab.
-User will be able to change his profile picture, full name and can save them.Will also be able to see the profile details of any of his contacts.
-Here we also have used the feature which will convert speech to text, which will help in messaging.
+* We have developed this messaging application which allows user to chat with any of the contacts from addressbook individually or in a group.
+* Only the authorized or registered users will be able to login to the application.
+* User will be able to make a calls and also will be able to check the history from Calls Tab.
+* User will be able to change his profile picture, full name and can save them.Will also be able to see the profile details of any of his contacts.
+* Here we also have used the feature which will convert speech to text, which will help in messaging.
 
 
 ### References:(optional)

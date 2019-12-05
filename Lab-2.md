@@ -24,9 +24,10 @@ Class Id : 29
 
 ## Approach & Workflow:
 
-### Registration Screen:
+### Welcome Screen:
 
-* This is the welcome screen and also the user authentication using Email/Phone number will be performed at this screen.  
+* This is the first screen which welcomes the user once the user opens the app. 
+* User have the two options here, one is the sign in button and the other is the sign up/register button.
 * Only after validating, user will be able to login to the messaging app.
 * If user have been already registered then he can directly sign in to the application. Else, he need to register.
 

@@ -31,27 +31,35 @@ Class Id : 29
 * Only after validating, user will be able to login to the messaging app.
 * If user have been already registered then he can directly sign in to the application. Else, he need to register.
 
-welcome screen image
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code1.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code12.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code13.JPG?raw=true)
 
 ### Sign Up/Register:
 
 * If the user is new to this application, he needs to get registered first in order to use the application. 
 * Validation is done at this screen.For validation purposes, we have used the firebase.
 
-Signup Screen Code Image
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code2.JPG?raw=true)
 
-Signup screen design code(layout)
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code21.JPG?raw=true)
 
-Signup Screen Image
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code22.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code23.JPG?raw=true)
 
 ### Sign In:
 
 * It the user have been already registered and wants to login, then he comes to this screen.
 * The screen is as follows:
 
-Sign in screen code image
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code3.JPG?raw=true)
 
-Sign in screen image
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code31.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code32.JPG?raw=true)
 
 ### Chat,Call,Contact and Profile Tabs(Second screen):
 
@@ -59,9 +67,11 @@ Sign in screen image
 * Here we can see 3 different tabs for Chats,Calls and Profile settings as shown below in the screenshot.
 * For displaying the tabs format, we have used the Fragments concept.
 
-Tabs screenshot code
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code4.JPG?raw=true)
 
-Tabs screenshot
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code41.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code42.JPG?raw=true)
 
 ### User's Profile Page:
 
@@ -69,8 +79,11 @@ Tabs screenshot
 * User will also be able to check the another's user profile like photo, name, media sent to him and favourite messages 
   with that user.
 
-code
-image
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code5.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code51.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code52.JPG?raw=true)
 
 ### Contacts Tab:
 
@@ -78,8 +91,12 @@ image
 * For this, we need to enable to the read permission in android.xml in order to do this.
 * We have also used the adapter concept to display all the contacts in the listview.
 
-code
-image
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code6.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code61.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code62.JPG?raw=true)
+
 
 ### Calls Tab:
 
@@ -87,8 +104,40 @@ image
 * All the calls will be displayed in the form of list view.
 * In order to display the calls in the list view, we are using the adapter concept.
 
-code
-output
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code7.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code71.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code72.JPG?raw=true)
+
+### Chat Tab:
+
+We can see users who are registered to the app in the chat tab and when we click on a userid a chat room will open, users can chat in that chat room by sending texts, emoticons, etc. speech to text option is also available.
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code8.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code81.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code82.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code83.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code84.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code85.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code86.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code87.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code88.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code89.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code810.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/webicp/blob/master/WebMobile%20Lab-2/Documents/code811.JPG?raw=true)
+
 
 ### Conclusion:
 
@@ -99,7 +148,13 @@ output
 * Here we also have used the feature which will convert speech to text, which will help in messaging.
 
 
-### References:(optional)
+### References:
+
+* https://vasundharavision.com/blog/android/firebase-crud-operation-for-android
+* https://github.com/DeromirNeves/whatsapp-android
+* https://www.androidhive.info/2015/09/android-material-design-working-with-tabs/
+* https://codelabs.developers.google.com/codelabs/firebase-android/#7
+
 
 
 

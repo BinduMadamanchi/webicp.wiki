@@ -34,8 +34,11 @@ welcome screen image
 ### Sign Up/Register:
 
 If the user is new to this application, he needs to get registered first in order to use the application. 
+Validation is done at this screen.For validation purposes, we have used the firebase.
 
 Signup Screen Code Image
+
+Signup screen design code(layout)
 
 Signup Screen Image
 
@@ -58,7 +61,40 @@ Tabs screenshot code
 
 Tabs screenshot
 
-### 
+### User's Profile Page:
+
+From this page, user will be able to change the name and the profile photo and then can save them.
+User will also be able to check the another's user profile like photo, name, media sent to him and favourite messages with that user.
+
+code
+image
+
+### Contacts Tab:
+
+The contacts can be imported from addressbook.
+For this, we need to enable to the read permission in android.xml in order to do this.
+We have also used the adapter concept to display all the contacts in the listview.
+
+code
+image
+
+### Calls Tab:
+
+It will show the calls history of the user i.e the calls that are done from this app.
+All the calls will be displayed in the form of list view.
+In order to display the calls in the list view, we are using the adapter concept.
+
+code
+output
+
+### Conclusion:
+
+We have developed this me
+
+
+### References:(optional)
+
+
 
 
 
